@@ -1,12 +1,16 @@
 <!-- head -->
 
-<div align="center"> 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=200&section=header&text=MrLaggingMan999ms&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer&descSize=22&descAlignY=60" width="100%" /> 
-  <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Aung+Kyaw+Kyaw+Myat;I+build+full-stack+web+apps;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Always+learning%2C+always+shipping" alt="Typing SVG" /> </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=MrLaggingMan999ms&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /> </div>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:4d4d4d&height=200&section=header&text=MrL&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer&descSize=22&descAlignY=60" width="100%" />
+ 
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+MrL;I+build+full-stack+web+apps;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Always+learning%2C+always+shipping" alt="Typing SVG" />
+  </a>
+ 
+  <br/><br/>
+ 
+  <img src="https://komarev.com/ghpvc/?username=MrLaggingMan999ms&label=PROFILE%20VIEWS&color=ffffff&style=for-the-badge" alt="profile views" />
+</div>
 
 <!-- body -->
 
