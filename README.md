@@ -1,10 +1,10 @@
 <!-- head -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:4d4d4d&height=200&section=header&text=MrL&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer&descSize=22&descAlignY=60" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:4d4d4d&height=200&section=header&text=MrLaggingMan999ms&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer&descSize=22&descAlignY=60" width="100%" />
  
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+MrL;I+build+full-stack+web+apps;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Always+learning%2C+always+shipping" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Aung+Kyaw+Kyaw+Myat;I+build+full-stack+web+apps;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Always+learning%2C+always+shipping" alt="Typing SVG" />
   </a>
  
   <br/><br/>
@@ -14,55 +14,60 @@
 
 <!-- body -->
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="60" alt="vite logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="60" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-</div>
-<br>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=npm" height="60" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="60" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=linux" height="60" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="60" alt="html logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="60" alt="css logo"  />
-</div>
+**Frontend**
+ 
+<p>
+  <img src="https://img.shields.io/badge/React-ffffff?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-ffffff?style=for-the-badge&logo=nextdotjs&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-ffffff?style=for-the-badge&logo=typescript&logoColor=black" />
+  <img src="https://img.shields.io/badge/JavaScript-ffffff?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tailwind-ffffff?style=for-the-badge&logo=tailwindcss&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vite-ffffff?style=for-the-badge&logo=vite&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-ffffff?style=for-the-badge&logo=html5&logoColor=black" />
+  <img src="https://img.shields.io/badge/CSS3-ffffff?style=for-the-badge&logo=css3&logoColor=black" />
+</p>
+ 
+**Backend**
+ 
+<p>
+  <img src="https://img.shields.io/badge/Node.js-ffffff?style=for-the-badge&logo=nodedotjs&logoColor=black" />
+  <img src="https://img.shields.io/badge/Express-ffffff?style=for-the-badge&logo=express&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-ffffff?style=for-the-badge&logo=python&logoColor=black" />
+  <img src="https://img.shields.io/badge/Java-ffffff?style=for-the-badge&logo=openjdk&logoColor=black" />
+  <img src="https://img.shields.io/badge/PostgreSQL-ffffff?style=for-the-badge&logo=postgresql&logoColor=black" />
+  <img src="https://img.shields.io/badge/MongoDB-ffffff?style=for-the-badge&logo=mongodb&logoColor=black" />
+</p>
+ 
+**Tools & DevOps**
+ 
+<p>
+  <img src="https://img.shields.io/badge/Git-ffffff?style=for-the-badge&logo=git&logoColor=black" />
+  <img src="https://img.shields.io/badge/GitHub-ffffff?style=for-the-badge&logo=github&logoColor=black" />
+  <img src="https://img.shields.io/badge/Linux-ffffff?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Docker-ffffff?style=for-the-badge&logo=docker&logoColor=black" />
+  <img src="https://img.shields.io/badge/VS%20Code-ffffff?style=for-the-badge&logo=visualstudiocode&logoColor=black" />
+  <img src="https://img.shields.io/badge/npm-ffffff?style=for-the-badge&logo=npm&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=black" />
+</p>
+
 <hr>
-<div align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrLaggingMan999ms&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrLaggingMan999ms&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" /> <br/> <img src="https://streak-stats.demolab.com?user=MrLaggingMan999ms&theme=tokyonight&hide_border=true&background=0d1117" /> </div>
-<hr>
+
 <div align="center">
-  <a href="https://www.linkedin.com/in/mr-lagging-man-02520a2b7/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://discord.com/users/1037734268467695667" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  </a>
-  <a href="https://www.twitch.tv/mrlaggingman999ms" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
-  </a>
-  <a href="https://dev.to/mr_laggingman_999ms" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&label=&color=0A0A0A&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="devto logo"  />
-  </a>
-   <a href="https://www.youtube.com/@mrlaggingman999ms" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="25" alt="youtube logo" />
-  </a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrLaggingMan999ms&show_icons=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrLaggingMan999ms&layout=compact&bg_color=000000&title_color=ffffff&text_color=ffffff&border_color=ffffff" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=MrLaggingMan999ms&background=000000&border=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA" />
 </div>
 
+<hr>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mr-lagging-man-02520a2b7/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://discord.com/users/1037734268467695667"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="https://www.twitch.tv/mrlaggingman999ms"><img src="https://img.shields.io/badge/Twitch-000000?style=for-the-badge&logo=twitch&logoColor=white" /></a>
+  <a href="https://dev.to/mr_laggingman_999ms"><img src="https://img.shields.io/badge/DEV.to-000000?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@mrlaggingman999ms"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="mailto:mrlaggingman999ms@gmail.com.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4d4d4d,100:000000&height=100&section=footer" width="100%" />
