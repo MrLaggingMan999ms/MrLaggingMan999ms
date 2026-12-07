@@ -2,7 +2,7 @@
 
 <div align="center">
  
-<img src="./assets/terminal.svg" alt="MrL terminal" width="100%" />
+<img src="./assets/terminal-ascii.svg" alt="MrL terminal" width="100%" />
  
 <br/>
  
