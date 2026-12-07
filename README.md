@@ -1,8 +1,10 @@
 <!-- head -->
 
-<h1 align="center">Hello, 
-  I am 🄼🅁🄻🄰🄶🄶🄸🄽🄶🄼🄰🄽𝟡𝟡𝟡🄼🅂
-  <img src="https://avatars.githubusercontent.com/u/151650112?v=4" height="24" alt="L" />.</h1>
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=200&section=header&text=MrL&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer&descSize=22&descAlignY=60" width="100%" /> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+MrL+%F0%9F%91%8B;I+build+full-stack+web+apps;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" /> </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=MrLaggingMan999ms&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /> </div>
 
 <!-- body -->
 
