@@ -2,7 +2,7 @@
 
 <div align="center"> 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=200&section=header&text=MrLaggingMan999ms&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer&descSize=22&descAlignY=60" width="100%" /> 
-  <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Aung+Kyaw+Kyaw+Myat+%F0%9F%91%8B;I+build+full-stack+web+apps;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" /> </a>
+  <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Aung+Kyaw+Kyaw+Myat;I+build+full-stack+web+apps;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Always+learning%2C+always+shipping" alt="Typing SVG" /> </a>
 
 <br/><br/>
 
