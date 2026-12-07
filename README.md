@@ -41,6 +41,7 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=css" height="60" alt="css logo"  />
 </div>
+<div align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrLaggingMan999ms&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrLaggingMan999ms&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" /> <br/> <img src="https://streak-stats.demolab.com?user=MrLaggingMan999ms&theme=tokyonight&hide_border=true&background=0d1117" /> </div>
 <hr>
 <div align="center">
   <a href="https://www.linkedin.com/in/mr-lagging-man-02520a2b7/" target="_blank">
