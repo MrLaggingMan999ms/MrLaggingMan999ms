@@ -8,6 +8,10 @@
   </a>
 </div>
 
+## ▌ABOUT ME
+ 
+I'm **Aung Kyaw Kyaw Myat**, a full-stack developer who designs and builds modern web applications end to end, from responsive interfaces to APIs and databases. I care about clean code, solid architecture, and shipping products people enjoy using.
+
 
 <!-- body -->
 
