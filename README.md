@@ -59,9 +59,7 @@ I'm **Aung Kyaw Kyaw Myat**, a full-stack developer who designs and builds moder
 ## ▌GITHUB STATS
  
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrLaggingMan999ms&show_icons=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrLaggingMan999ms&layout=compact&bg_color=000000&title_color=ffffff&text_color=ffffff&border_color=ffffff" alt="Top languages" />
-  <br/>
+  
   <img src="https://streak-stats.demolab.com?user=MrLaggingMan999ms&background=000000&border=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub streak" />
 </div>
 
