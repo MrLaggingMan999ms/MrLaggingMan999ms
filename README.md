@@ -54,6 +54,16 @@ I'm **Aung Kyaw Kyaw Myat**, a full-stack developer who designs and builds moder
   <img src="https://img.shields.io/badge/Figma-ffffff?style=for-the-badge&logo=figma&logoColor=black" alt="Figma" />
 </p>
 
+<hr>
+
+## ▌FEATURED PROJECTS
+ 
+| Project | Description | Tech |
+|---------|-------------|------|
+| [**my-website-portfolio-main**](https://github.com/MrLaggingMan999ms/my-website-portfolio-main) | Personal portfolio website | `JavaScript` `HTML` `CSS` |
+| **[Project 2 name]** | One-line description of what it does | `Next.js` `Node.js` `PostgreSQL` |
+| **[Project 3 name]** | One-line description of what it does | `React` `Express` `MongoDB` |
+
 
 <hr>
 
