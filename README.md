@@ -15,41 +15,45 @@ I'm **Aung Kyaw Kyaw Myat**, a full-stack developer who designs and builds moder
 
 <!-- body -->
 
+## ▌TECH STACK
+ 
 **Frontend**
  
 <p>
-  <img src="https://img.shields.io/badge/React-ffffff?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-ffffff?style=for-the-badge&logo=nextdotjs&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-ffffff?style=for-the-badge&logo=typescript&logoColor=black" />
-  <img src="https://img.shields.io/badge/JavaScript-ffffff?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind-ffffff?style=for-the-badge&logo=tailwindcss&logoColor=black" />
-  <img src="https://img.shields.io/badge/Vite-ffffff?style=for-the-badge&logo=vite&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-ffffff?style=for-the-badge&logo=html5&logoColor=black" />
-  <img src="https://img.shields.io/badge/CSS3-ffffff?style=for-the-badge&logo=css3&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-ffffff?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-ffffff?style=for-the-badge&logo=nextdotjs&logoColor=black" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-ffffff?style=for-the-badge&logo=typescript&logoColor=black" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-ffffff?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind-ffffff?style=for-the-badge&logo=tailwindcss&logoColor=black" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-ffffff?style=for-the-badge&logo=vite&logoColor=black" alt="Vite" />
+  <img src="https://img.shields.io/badge/HTML5-ffffff?style=for-the-badge&logo=html5&logoColor=black" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-ffffff?style=for-the-badge&logo=css3&logoColor=black" alt="CSS3" />
 </p>
  
-**Backend**
+**Backend & Databases**
  
 <p>
-  <img src="https://img.shields.io/badge/Node.js-ffffff?style=for-the-badge&logo=nodedotjs&logoColor=black" />
-  <img src="https://img.shields.io/badge/Express-ffffff?style=for-the-badge&logo=express&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-ffffff?style=for-the-badge&logo=python&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-ffffff?style=for-the-badge&logo=openjdk&logoColor=black" />
-  <img src="https://img.shields.io/badge/PostgreSQL-ffffff?style=for-the-badge&logo=postgresql&logoColor=black" />
-  <img src="https://img.shields.io/badge/MongoDB-ffffff?style=for-the-badge&logo=mongodb&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-ffffff?style=for-the-badge&logo=nodedotjs&logoColor=black" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-ffffff?style=for-the-badge&logo=express&logoColor=black" alt="Express" />
+  <img src="https://img.shields.io/badge/Python-ffffff?style=for-the-badge&logo=python&logoColor=black" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ffffff?style=for-the-badge&logo=openjdk&logoColor=black" alt="Java" />
+  <img src="https://img.shields.io/badge/PostgreSQL-ffffff?style=for-the-badge&logo=postgresql&logoColor=black" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-ffffff?style=for-the-badge&logo=mongodb&logoColor=black" alt="MongoDB" />
 </p>
  
 **Tools & DevOps**
  
 <p>
-  <img src="https://img.shields.io/badge/Git-ffffff?style=for-the-badge&logo=git&logoColor=black" />
-  <img src="https://img.shields.io/badge/GitHub-ffffff?style=for-the-badge&logo=github&logoColor=black" />
-  <img src="https://img.shields.io/badge/Linux-ffffff?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-ffffff?style=for-the-badge&logo=docker&logoColor=black" />
-  <img src="https://img.shields.io/badge/VS%20Code-ffffff?style=for-the-badge&logo=visualstudiocode&logoColor=black" />
-  <img src="https://img.shields.io/badge/npm-ffffff?style=for-the-badge&logo=npm&logoColor=black" />
-  <img src="https://img.shields.io/badge/Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-ffffff?style=for-the-badge&logo=git&logoColor=black" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-ffffff?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Linux-ffffff?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-ffffff?style=for-the-badge&logo=docker&logoColor=black" alt="Docker" />
+  <img src="https://img.shields.io/badge/VS%20Code-ffffff?style=for-the-badge&logo=visualstudiocode&logoColor=black" alt="VS Code" />
+  <img src="https://img.shields.io/badge/npm-ffffff?style=for-the-badge&logo=npm&logoColor=black" alt="npm" />
+  <img src="https://img.shields.io/badge/Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=black" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Figma-ffffff?style=for-the-badge&logo=figma&logoColor=black" alt="Figma" />
 </p>
+
 
 <hr>
 
