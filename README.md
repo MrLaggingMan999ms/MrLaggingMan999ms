@@ -1,18 +1,13 @@
 <!-- head -->
 
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:4d4d4d&height=220&section=header&text=Aung%20Kyaw%20Kyaw%20Myat&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer&descSize=22&descAlignY=60" width="100%" alt="Aung Kyaw Kyaw Myat – Full-Stack Developer" />
  
-<img src="./assets/terminal-ascii.svg" alt="MrL terminal" width="100%" />
- 
-<br/>
- 
-<img src="https://komarev.com/ghpvc/?username=MrLaggingMan999ms&label=PLAYER%20VIEWS&color=333333&style=for-the-badge" alt="profile views" />
-<img src="https://img.shields.io/github/followers/MrLaggingMan999ms?style=for-the-badge&logo=github&logoColor=white&labelColor=555555&color=333333" alt="followers" />
-<img src="https://img.shields.io/github/stars/MrLaggingMan999ms/my-website-portfolio-main?style=for-the-badge&logo=github&logoColor=white&labelColor=555555&color=333333" alt="stars" />
- 
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FFFFFF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Building+scalable%2C+user-focused+web+applications;Always+learning%2C+always+shipping" alt="Typing SVG" />
+  </a>
 </div>
- 
-<p align="center">▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄</p>
+
 
 <!-- body -->
 
